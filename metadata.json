@@ -1,0 +1,6 @@
+{
+  "name": "AgroMT Conecta",
+  "description": "O marketplace + serviços do agro mato-grossense. Tudo perto de você.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
